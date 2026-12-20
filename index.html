@@ -3,82 +3,179 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pizzora - Okara | Order on WhatsApp</title>
-<meta name="description" content="Pizzora Okara - fresh pizza, deals aur WhatsApp par ek tap mein order. Depalpur Road, Okara.">
+<title>PIZZORA - Okara | The Perfect Pizza Experience</title>
+<meta name="description" content="Pizzora Okara - Fresh ingredients, irresistible taste. Menu dekhein aur WhatsApp par ek tap mein order karein. Depalpur Road, Okara.">
 <style>
   *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-  body{background:#fff8f0;color:#2b1a12}
-  header{background:#c1272d;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-  header .logo{font-size:22px;font-weight:800}
-  header .logo span{color:#ffc53d}
-  header a{color:#fff;text-decoration:none;font-weight:700;background:#25d366;padding:8px 14px;border-radius:20px;font-size:14px}
-  .hero{background:linear-gradient(135deg,#c1272d,#8f1d22);color:#fff;text-align:center;padding:48px 20px 40px}
-  .hero h1{font-size:34px;line-height:1.2}
-  .hero h1 span{color:#ffc53d}
-  .hero p{margin:12px auto 22px;max-width:480px;opacity:.95}
-  .btn{display:inline-block;background:#25d366;color:#fff;text-decoration:none;font-weight:800;padding:14px 28px;border-radius:30px;font-size:17px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-  .btn.call{background:#fff;color:#c1272d;margin-left:8px}
-  section{max-width:900px;margin:0 auto;padding:36px 18px}
-  h2{text-align:center;font-size:26px;margin-bottom:6px}
-  .sub{text-align:center;color:#8a6d5c;margin-bottom:24px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-  .card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.07)}
-  .card .tag{display:inline-block;background:#ffc53d;color:#5b3a00;font-size:12px;font-weight:800;padding:3px 10px;border-radius:12px;margin-bottom:8px}
-  .card h3{font-size:19px;margin-bottom:6px}
-  .card p{color:#8a6d5c;font-size:14px;margin-bottom:12px}
-  .price{font-size:20px;font-weight:800;color:#c1272d}
-  .price small{color:#8a6d5c;font-weight:400;font-size:13px}
-  .card a{display:inline-block;margin-top:10px;background:#25d366;color:#fff;text-decoration:none;font-weight:700;padding:9px 18px;border-radius:20px;font-size:14px}
-  .deal{background:#2b1a12;color:#fff;border-radius:16px;padding:26px;text-align:center}
-  .deal h3{font-size:24px;color:#ffc53d;margin-bottom:8px}
-  .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;text-align:center}
-  .info .card h3{color:#c1272d}
-  footer{background:#2b1a12;color:#d8c6ba;text-align:center;padding:26px 18px;font-size:14px}
-  .wa-float{position:fixed;bottom:18px;right:18px;background:#25d366;color:#fff;text-decoration:none;font-weight:800;padding:14px 20px;border-radius:30px;box-shadow:0 4px 16px rgba(0,0,0,.3);z-index:10}
-  .demo-note{text-align:center;font-size:12px;color:#b39a8a;padding:10px}
+  html{scroll-behavior:smooth}
+  body{background:#fff;color:#1c1410}
+  a{text-decoration:none}
+  header{position:sticky;top:0;z-index:50;background:#120b08;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;box-shadow:0 2px 14px rgba(0,0,0,.35)}
+  .logo{font-size:26px;font-weight:900;letter-spacing:.5px}
+  .logo span{color:#e8232a}
+  .logo small{display:block;font-size:10px;font-weight:600;color:#f5c542;letter-spacing:2px}
+  nav{display:flex;gap:22px}
+  nav a{color:#fff;font-weight:600;font-size:15px}
+  nav a:hover,nav a.active{color:#f5c542}
+  .order-top{background:#e8232a;color:#fff;font-weight:800;padding:10px 20px;border-radius:24px;font-size:14px}
+  .hero{background:linear-gradient(100deg,rgba(10,5,3,.96) 42%,rgba(10,5,3,.25)),url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1600&q=80&auto=format&fit=crop') center/cover;color:#fff;padding:70px 20px 80px}
+  .hero-in{max-width:1150px;margin:0 auto}
+  .welcome{color:#f5c542;font-style:italic;font-size:24px;font-weight:600}
+  .hero h1{font-size:52px;line-height:1.08;margin:8px 0 14px;font-weight:900}
+  .hero h1 span{color:#e8232a}
+  .hero p{font-size:18px;opacity:.95;max-width:460px;line-height:1.5}
+  .hero-btns{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-block;background:#e8232a;color:#fff;font-weight:800;padding:15px 32px;border-radius:30px;font-size:16px;box-shadow:0 6px 18px rgba(232,35,42,.4)}
+  .btn.wa{background:#25d366;box-shadow:0 6px 18px rgba(37,211,102,.35)}
+  .cats{max-width:1150px;margin:-42px auto 0;background:#fff;border-radius:22px;box-shadow:0 10px 34px rgba(0,0,0,.13);padding:22px 14px;display:flex;justify-content:space-around;gap:8px;flex-wrap:wrap;position:relative;z-index:5}
+  .cat{text-align:center;width:118px}
+  .cat img{width:92px;height:92px;object-fit:cover;border-radius:50%;border:3px solid #fdeeda}
+  .cat p{margin-top:8px;font-weight:700;font-size:14px}
+  section{max-width:1150px;margin:0 auto;padding:56px 18px 10px}
+  .sec-title{text-align:center;font-size:32px;font-weight:900}
+  .sec-title:before,.sec-title:after{content:"";display:inline-block;width:44px;height:3px;background:#e8232a;vertical-align:middle;margin:0 14px;border-radius:2px}
+  .sec-sub{text-align:center;color:#8a6d5c;margin:8px 0 30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid #f3e7dc;border-radius:18px;padding:16px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+  .card img{width:100%;height:150px;object-fit:cover;border-radius:14px}
+  .card h3{margin:12px 0 4px;font-size:18px}
+  .card p{color:#8a6d5c;font-size:13px;min-height:34px}
+  .price{font-size:20px;font-weight:900;color:#e8232a;margin:8px 0 12px}
+  .price small{color:#8a6d5c;font-weight:600;font-size:12px}
+  .add{display:inline-block;background:#e8232a;color:#fff;font-weight:800;padding:10px 24px;border-radius:22px;font-size:14px}
+  .offer{max-width:1150px;margin:48px auto 0;background:linear-gradient(95deg,#7a0d12,#c1272d 55%,#5c090e);color:#fff;border-radius:22px;padding:34px 30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .offer h3{font-size:34px;font-weight:900;line-height:1.15}
+  .offer h3 span{color:#f5c542}
+  .code{border:2px dashed #f5c542;border-radius:14px;padding:12px 26px;text-align:center}
+  .code small{display:block;letter-spacing:1px}
+  .code b{font-size:24px;color:#f5c542;letter-spacing:2px}
+  .offer .btn{background:#f5c542;color:#3a2400;box-shadow:none}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+  .about img{width:100%;height:340px;object-fit:cover;border-radius:20px}
+  .about .tag{color:#e8232a;font-weight:800;letter-spacing:1px}
+  .about h2{font-size:34px;font-weight:900;margin:8px 0 12px}
+  .about p{color:#5c4a3e;line-height:1.7}
+  .feats{display:flex;gap:26px;margin:22px 0;flex-wrap:wrap}
+  .feat{text-align:center;font-weight:800;font-size:14px}
+  .feat span{display:block;font-size:26px;margin-bottom:4px}
+  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .rev{background:#fffaf4;border:1px solid #f3e7dc;border-radius:18px;padding:22px}
+  .rev p{color:#5c4a3e;line-height:1.6;font-style:italic}
+  .stars{color:#f5a623;font-size:18px;margin:12px 0 6px;letter-spacing:2px}
+  .rev b{font-size:15px}
+  footer{background:#120b08;color:#d8c6ba;margin-top:60px;padding:48px 20px 0}
+  .foot{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;padding-bottom:36px}
+  footer h4{color:#fff;margin-bottom:14px;font-size:17px}
+  footer a{color:#d8c6ba;display:block;margin:8px 0}
+  footer p{margin:8px 0;line-height:1.6}
+  .copy{border-top:1px solid #33241c;text-align:center;padding:16px;font-size:13px}
+  .demo-note{text-align:center;font-size:12px;color:#b39a8a;padding:12px;background:#fffaf4}
+  .wa-float{position:fixed;bottom:18px;right:18px;background:#25d366;color:#fff;font-weight:800;padding:14px 22px;border-radius:30px;box-shadow:0 6px 20px rgba(0,0,0,.3);z-index:60}
+  @media(max-width:760px){nav{display:none}.hero{padding:52px 18px 70px}.hero h1{font-size:38px}.about{grid-template-columns:1fr}.offer h3{font-size:27px}.sec-title{font-size:26px}}
 </style>
 </head>
 <body>
 <header>
-  <div class="logo">PIZZ<span>ORA</span></div>
-  <a href="https://wa.me/923007383624?text=Assalam%20o%20Alaikum!%20Mujhe%20pizza%20order%20karna%20hai.">WhatsApp Order</a>
+  <div class="logo">PIZZ<span>ORA</span><small>OKARA</small></div>
+  <nav>
+    <a href="#" class="active">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#offers">Offers</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="order-top" href="https://wa.me/923007383624?text=Assalam%20o%20Alaikum!%20Mujhe%20pizza%20order%20karna%20hai.">Order Now</a>
 </header>
 <div class="hero">
-  <h1>Garam, Fresh Pizza<br><span>Seedha Aap Ke Ghar</span></h1>
-  <p>Okara mein sab se mazaydar pizza - menu dekhein, deal chunein, aur ek tap mein WhatsApp par order kar dein.</p>
-  <a class="btn" href="https://wa.me/923007383624?text=Assalam%20o%20Alaikum!%20Mujhe%20pizza%20order%20karna%20hai.">Order on WhatsApp</a>
-  <a class="btn call" href="tel:+923007383624">Call: 0300-7383624</a>
+  <div class="hero-in">
+    <div class="welcome">Welcome to Pizzora</div>
+    <h1>The Perfect<br><span>Pizza</span> Experience!</h1>
+    <p>Fresh Ingredients. Irresistible Taste.<br>Always at Your Service.</p>
+    <div class="hero-btns">
+      <a class="btn" href="#menu">Order Now &rarr;</a>
+      <a class="btn wa" href="https://wa.me/923007383624?text=Assalam%20o%20Alaikum!%20Mujhe%20pizza%20order%20karna%20hai.">WhatsApp Order</a>
+    </div>
+  </div>
 </div>
-<section>
-  <h2>Hamara Menu</h2>
-  <p class="sub">Har pizza fresh dough aur premium cheese ke sath</p>
+<div class="cats">
+  <div class="cat"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80&auto=format&fit=crop" alt="Classic Pizzas"><p>Classic Pizzas</p></div>
+  <div class="cat"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80&auto=format&fit=crop" alt="Special Pizzas"><p>Special Pizzas</p></div>
+  <div class="cat"><img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=400&q=80&auto=format&fit=crop" alt="Cheesy Delight"><p>Cheesy Delight</p></div>
+  <div class="cat"><img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=400&q=80&auto=format&fit=crop" alt="Calzones"><p>Calzones</p></div>
+  <div class="cat"><img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=400&q=80&auto=format&fit=crop" alt="Garlic Bread"><p>Garlic Bread</p></div>
+  <div class="cat"><img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80&auto=format&fit=crop" alt="Cold Drinks"><p>Cold Drinks</p></div>
+  <div class="cat"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80&auto=format&fit=crop" alt="Desserts"><p>Desserts</p></div>
+</div>
+<section id="menu">
+  <h2 class="sec-title">Our Popular Pizzas</h2>
+  <p class="sec-sub">Tried. Loved. Always a Hit!</p>
   <div class="grid">
-    <div class="card"><span class="tag">BEST SELLER</span><h3>Chicken Tikka Pizza</h3><p>Spicy chicken tikka, onions, capsicum aur extra cheese.</p><div class="price">Rs 650 <small>/ Medium</small></div><a href="https://wa.me/923007383624?text=Mujhe%20Chicken%20Tikka%20Pizza%20(Medium)%20order%20karna%20hai.">Order Karein</a></div>
-    <div class="card"><span class="tag">POPULAR</span><h3>Chicken Fajita Pizza</h3><p>Fajita chicken, jalapenos, olives aur mozzarella.</p><div class="price">Rs 700 <small>/ Medium</small></div><a href="https://wa.me/923007383624?text=Mujhe%20Chicken%20Fajita%20Pizza%20(Medium)%20order%20karna%20hai.">Order Karein</a></div>
-    <div class="card"><h3>Cheese Lover Pizza</h3><p>Double cheese, creamy sauce - cheese lovers ke liye khaas.</p><div class="price">Rs 600 <small>/ Medium</small></div><a href="https://wa.me/923007383624?text=Mujhe%20Cheese%20Lover%20Pizza%20(Medium)%20order%20karna%20hai.">Order Karein</a></div>
-    <div class="card"><h3>Veggie Pizza</h3><p>Fresh sabziyan, sweet corn, olives aur cheese.</p><div class="price">Rs 550 <small>/ Medium</small></div><a href="https://wa.me/923007383624?text=Mujhe%20Veggie%20Pizza%20(Medium)%20order%20karna%20hai.">Order Karein</a></div>
-    <div class="card"><h3>BBQ Chicken Pizza</h3><p>Smoky BBQ sauce, grilled chicken aur onions.</p><div class="price">Rs 750 <small>/ Medium</small></div><a href="https://wa.me/923007383624?text=Mujhe%20BBQ%20Chicken%20Pizza%20(Medium)%20order%20karna%20hai.">Order Karein</a></div>
-    <div class="card"><h3>Crown Crust Pizza</h3><p>Cheese bhara crust, chicken topping - family favourite.</p><div class="price">Rs 950 <small>/ Large</small></div><a href="https://wa.me/923007383624?text=Mujhe%20Crown%20Crust%20Pizza%20(Large)%20order%20karna%20hai.">Order Karein</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=700&q=80&auto=format&fit=crop" alt="Chicken Tikka Pizza"><h3>Chicken Tikka Pizza</h3><p>Spicy chicken tikka, onions, capsicum aur extra cheese.</p><div class="price">Rs 650 <small>/ Medium</small></div><a class="add" href="https://wa.me/923007383624?text=Mujhe%20Chicken%20Tikka%20Pizza%20(Medium)%20order%20karna%20hai.">Order Karein</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700&q=80&auto=format&fit=crop" alt="Chicken Fajita Pizza"><h3>Chicken Fajita Pizza</h3><p>Fajita chicken, jalapenos, olives aur mozzarella.</p><div class="price">Rs 700 <small>/ Medium</small></div><a class="add" href="https://wa.me/923007383624?text=Mujhe%20Chicken%20Fajita%20Pizza%20(Medium)%20order%20karna%20hai.">Order Karein</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=700&q=80&auto=format&fit=crop" alt="Cheese Lover Pizza"><h3>Cheese Lover Pizza</h3><p>Double cheese, creamy sauce - cheese lovers ke liye khaas.</p><div class="price">Rs 600 <small>/ Medium</small></div><a class="add" href="https://wa.me/923007383624?text=Mujhe%20Cheese%20Lover%20Pizza%20(Medium)%20order%20karna%20hai.">Order Karein</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&q=80&auto=format&fit=crop" alt="Crown Crust Pizza"><h3>Crown Crust Pizza</h3><p>Cheese bhara crust, chicken topping - family favourite.</p><div class="price">Rs 950 <small>/ Large</small></div><a class="add" href="https://wa.me/923007383624?text=Mujhe%20Crown%20Crust%20Pizza%20(Large)%20order%20karna%20hai.">Order Karein</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=700&q=80&auto=format&fit=crop" alt="Veggie Pizza"><h3>Veggie Pizza</h3><p>Fresh sabziyan, sweet corn, olives aur cheese.</p><div class="price">Rs 550 <small>/ Medium</small></div><a class="add" href="https://wa.me/923007383624?text=Mujhe%20Veggie%20Pizza%20(Medium)%20order%20karna%20hai.">Order Karein</a></div>
+  </div>
+  <div class="offer" id="offers">
+    <h3>Get <span>20% OFF</span><br>on Your First Order!</h3>
+    <div class="code"><small>Use Code:</small><b>PIZZORA20</b></div>
+    <a class="btn" href="https://wa.me/923007383624?text=Mujhe%20PIZZORA20%20code%20ke%20sath%20pehla%20order%20karna%20hai.">Order Now &rarr;</a>
   </div>
 </section>
-<section>
-  <div class="deal">
-    <h3>Family Deal - Sirf Rs 1,499</h3>
-    <p>1 Large Pizza + 1.5 Litre Cold Drink + Garlic Bread<br>Poori family ke liye, ek hi deal mein!</p>
-    <br><a class="btn" href="https://wa.me/923007383624?text=Mujhe%20Family%20Deal%20(Rs%201499)%20order%20karni%20hai.">Deal Order Karein</a>
+<section id="about">
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=1000&q=80&auto=format&fit=crop" alt="About Pizzora">
+    <div>
+      <div class="tag">- About Pizzora -</div>
+      <h2>More Than Just Pizza</h2>
+      <p>At Pizzora, we believe in bringing people together with delicious food. Our pizzas are made with the freshest ingredients, prepared with love, and baked to perfection.</p>
+      <div class="feats">
+        <div class="feat"><span>&#127859;</span>Fresh<br>Ingredients</div>
+        <div class="feat"><span>&#10084;&#65039;</span>Great<br>Taste</div>
+        <div class="feat"><span>&#128757;</span>Fast<br>Service</div>
+      </div>
+      <a class="btn" href="#menu">Learn More &rarr;</a>
+    </div>
   </div>
 </section>
-<section>
-  <h2>Rabta Karein</h2>
-  <p class="sub">Order, delivery ya koi sawal - hum hazir hain</p>
-  <div class="info">
-    <div class="card"><h3>Address</h3><p>Depalpur Road,<br>Okara</p></div>
-    <div class="card"><h3>Phone / WhatsApp</h3><p>0300-7383624</p></div>
-    <div class="card"><h3>Timing</h3><p>Rozana<br>12 PM - 12 AM</p></div>
+<section id="reviews">
+  <h2 class="sec-title">What Our Customers Say</h2>
+  <p class="sec-sub">Okara ke pizza lovers ki pasand</p>
+  <div class="rev-grid">
+    <div class="rev"><p>"Absolutely delicious! Pizzora never disappoints."</p><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>Sarah Khan</b></div>
+    <div class="rev"><p>"Best pizza in town! Highly recommended."</p><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>Ali Raza</b></div>
+    <div class="rev"><p>"Amazing taste and super fast delivery!"</p><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>Ayesha Malik</b></div>
   </div>
 </section>
-<footer>Pizzora - Okara - Garam pizza, tez delivery</footer>
-<p class="demo-note">Demo website - menu aur rates sample hain, asal menu ke mutabiq badal diye jayenge.</p>
+<footer id="contact">
+  <div class="foot">
+    <div>
+      <div class="logo">PIZZ<span>ORA</span></div>
+      <p>Good Food. Good Mood.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="#">&gt; Home</a>
+      <a href="#menu">&gt; Menu</a>
+      <a href="#about">&gt; About</a>
+      <a href="#contact">&gt; Contact</a>
+    </div>
+    <div>
+      <h4>Contact Us</h4>
+      <p>Phone / WhatsApp: 0300-7383624</p>
+      <p>Depalpur Road, Okara</p>
+      <p>Timing: Rozana 12 PM - 12 AM</p>
+    </div>
+    <div>
+      <h4>Follow Us</h4>
+      <a href="https://wa.me/923007383624">WhatsApp</a>
+      <a href="tel:+923007383624">Call Karein</a>
+    </div>
+  </div>
+  <div class="copy">&copy; 2026 Pizzora, Okara. All Rights Reserved.</div>
+</footer>
+<p class="demo-note">Demo website - menu, rates aur reviews sample hain, asal menu ke mutabiq badal diye jayenge.</p>
 <a class="wa-float" href="https://wa.me/923007383624?text=Assalam%20o%20Alaikum!%20Mujhe%20pizza%20order%20karna%20hai.">WhatsApp Order</a>
 </body>
 </html>
